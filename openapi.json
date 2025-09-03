@@ -1,0 +1,69 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Yahoo Fantasy Football API",
+    "version": "1.0.0",
+    "description": "Access Yahoo Fantasy Football teams, players, and matchups."
+  },
+  "paths": {
+    "/players": {
+      "get": {
+        "summary": "Get all players",
+        "responses": {
+          "200": {
+            "description": "A list of players",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "Team": {"type": "string"},
+                      "Player": {"type": "string"},
+                      "Position": {"type": "string"},
+                      "NFL Team": {"type": "string"},
+                      "Status": {"type": "string"},
+                      "Projected Points": {"type": "number"},
+                      "Actual Points": {"type": "number"}
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/teams": {
+      "get": {
+        "summary": "Get all teams",
+        "responses": {
+          "200": {
+            "description": "A list of teams",
+            "content": {"application/json": {}}
+          }
+        }
+      }
+    },
+    "/matchups": {
+      "get": {
+        "summary": "Get matchups",
+        "parameters": [
+          {
+            "name": "week",
+            "in": "query",
+            "required": false,
+            "schema": {"type": "integer"}
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matchups",
+            "content": {"application/json": {}}
+          }
+        }
+      }
+    }
+  }
+}

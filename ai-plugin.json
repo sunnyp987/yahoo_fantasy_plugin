@@ -1,0 +1,18 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Yahoo Fantasy Football",
+  "name_for_model": "yahoo_fantasy",
+  "description_for_human": "Access your Yahoo Fantasy Football league, teams, players, and matchups.",
+  "description_for_model": "Use this API to fetch Yahoo Fantasy Football teams, players, matchups, live points, and projections.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://281887b45b9a.ngrok-free.app/openapi.json",
+    "is_user_authenticated": false
+  },
+  "logo_url": "https://example.com/logo.png",
+  "contact_email": "your-email@example.com",
+  "legal_info_url": "https://example.com/terms"
+}
